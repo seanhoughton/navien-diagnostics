@@ -29,3 +29,17 @@ The older NCB-240 / KDC-330F protocol compatibility remains unverified.
 
 ## Resume development
 Read [AGENTS.md](AGENTS.md), [hardware and diagnostic context](docs/hardware.md), [upstream protocol references](docs/protocol-references.md), and [V0.1 implementation plan](docs/v0.1.md) in that order. These documents are the handoff from initial research. No firmware has been built or flashed, no capture has been collected, and exact display SKU remains to be confirmed. Begin with the vendor example for the physical panel and a bench-tested passive receiver. The Python utilities are initial untested scaffolding.
+
+## UI mockups
+
+Editable SVG recreations of the original conversation concepts, sized for an 800×480 display. All displayed data and network addresses are illustrative.
+
+### V0.1 — Minimal capture screen (implement first)
+
+![Minimal capture screen](docs/mockups/capture-v0.1.svg)
+
+### Future version — Bus analyzer
+
+![Protocol analyzer screen](docs/mockups/bus-analyzer.svg)
+
+The analyzer is a later milestone; do not implement its packet decoding, filtering or advanced controls as part of V0.1.
