@@ -26,3 +26,6 @@ Expected firmware endpoints: GET /status (JSON), GET /capture.bin (raw bytes), G
 - https://docs.waveshare.com/ESP32-S3-Touch-LCD-7B
 
 The older NCB-240 / KDC-330F protocol compatibility remains unverified.
+
+## Resume development
+Read [AGENTS.md](AGENTS.md), [hardware and diagnostic context](docs/hardware.md), [upstream protocol references](docs/protocol-references.md), and [V0.1 implementation plan](docs/v0.1.md) in that order. These documents are the handoff from initial research. No firmware has been built or flashed, no capture has been collected, and exact display SKU remains to be confirmed. Begin with the vendor example for the physical panel and a bench-tested passive receiver. The Python utilities are initial untested scaffolding.
