@@ -43,3 +43,6 @@ Editable SVG recreations of the original conversation concepts, sized for an 800
 ![Protocol analyzer screen](docs/mockups/bus-analyzer.svg)
 
 The analyzer is a later milestone; do not implement its packet decoding, filtering or advanced controls as part of V0.1.
+
+## Legacy protocol investigation
+See [legacy Ready-Link research and capture playbook](docs/legacy-research.md) for original NCB manual references, NCB-H telemetry evidence, both frame families and silence troubleshooting.
