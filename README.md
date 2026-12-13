@@ -1,1 +1,28 @@
-# navien-diagnostics
+# Navien diagnostics
+
+Minimal passive serial capture appliance for a Waveshare ESP32-S3 7-inch touchscreen, with offline analysis on macOS.
+
+## V0.1
+- Capture incoming serial bytes without transmitting to the observed equipment.
+- Show Wi-Fi status, IP address, byte count, elapsed time and recent hexadecimal bytes.
+- Start, stop and clear capture locally.
+- Preserve raw bytes in a bounded buffer; stop on capacity exhaustion.
+- Export raw bytes and timestamp metadata over local HTTP.
+- Analyze captures on the Mac; defer decoding, Home Assistant and persistent storage.
+
+## Status
+Initial specification and host utilities only. Firmware and board-specific display integration are not yet implemented or tested. Verify the exact Waveshare board revision and use a physically receive-only isolated interface before connecting to equipment. Test with a separate bench signal source first.
+
+## Host workflow
+`python3 tools/download.py http://navien-debug.local captures/session.bin`
+
+`python3 tools/inspect.py captures/session.bin`
+
+Expected firmware endpoints: GET /status (JSON), GET /capture.bin (raw bytes), GET /capture.csv (timestamp metadata). The download utility works once firmware implements the endpoint.
+
+## References
+- https://github.com/htumanyan/navien
+- https://docs.waveshare.com/ESP32-S3-Touch-LCD-7
+- https://docs.waveshare.com/ESP32-S3-Touch-LCD-7B
+
+The older NCB-240 / KDC-330F protocol compatibility remains unverified.
